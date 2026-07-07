@@ -1,0 +1,11 @@
+torch
+torchvision
+monai
+numpy
+nibabel
+opencv-python
+pyvista
+fastapi
+uvicorn
+streamlit
+pytorch-grad-cam
